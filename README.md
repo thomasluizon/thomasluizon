@@ -9,7 +9,7 @@ São Paulo, Brazil (UTC-3).
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=vercel&logoColor=white)](https://thomas-luizon-portfolio.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/thomas-luizon/)
-<!-- email badge goes here -->
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:thomaslrgregorio@gmail.com)
 
 </div>
 
