@@ -21,7 +21,7 @@ São Paulo, Brazil (UTC-3).
 
 [Website](https://useorbit.org) · [Web app](https://app.useorbit.org) · [Frontend code](https://github.com/orbit-habits/orbit-ui-mobile) · [API code](https://github.com/orbit-habits/orbit-api)
 
-| | |
+| Part | Built with |
 |---|---|
 | **Apps** | Next.js and React on the web. Expo and React Native on Android, with a home-screen widget |
 | **API** | .NET 10, Clean Architecture, CQRS, PostgreSQL |
@@ -35,14 +35,13 @@ The rule behind the AI: every AI and MCP action goes through the same command pi
 Agents write most of the code. I own the spec, the checks, the review and the decision. That is how I merged more than 3,000 pull requests on Orbit.
 
 ```mermaid
-flowchart LR
-    A[Ticket with a<br>pass or fail check] --> B[Agent in its own<br>git worktree]
-    B --> C[Pull request]
-    C --> D[CI]
-    D --> E[Fresh AI review]
-    E --> F[Merge]
-    D -. fails .-> B
-    E -. findings .-> B
+flowchart TD
+    A[Ticket with a pass or fail check] --> B[Agent in its own git worktree]
+    B --> C[Pull request and CI]
+    C --> D[Fresh AI review]
+    D --> E[Merge]
+    C -. fails .-> B
+    D -. findings .-> B
 ```
 
 ## Selected work
@@ -56,7 +55,7 @@ flowchart LR
 
 ## Toolbox
 
-| | |
+| Area | Tools |
 |---|---|
 | **Languages** | C#, TypeScript, Python, Go, Ruby |
 | **Backend** | .NET, Django, Rails, Node.js |
