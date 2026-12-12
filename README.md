@@ -1,64 +1,66 @@
-<h1 align="center">Hi, I'm Thomas</h1>
+<div align="center">
 
-<p align="center">
-  Senior Software Engineer focused on building clean, reliable software.
-</p>
+# Thomas Luizon
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2800&pause=400&color=58A6FF&center=true&vCenter=true&width=700&lines=Senior+Software+Engineer;Building+with+.NET%2C+Node.js%2C+React%2C+and+TypeScript;Always+learning%2C+always+shipping"
-      alt="Typing SVG"
-    />
-  </a>
-</p>
+**Senior Full-Stack Product Engineer**
 
-<p align="center">
-  <a href="https://github.com/thomasluizon">
-    <img
-      height="165"
-      src="https://github-readme-stats.vercel.app/api?username=thomasluizon&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight"
-      alt="Thomas Luizon GitHub stats"
-    />
-  </a>
-  <a href="https://github.com/thomasluizon">
-    <img
-      height="165"
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=thomasluizon&layout=compact&langs_count=8&theme=tokyonight"
-      alt="Most used languages"
-    />
-  </a>
-</p>
+I build products end to end with .NET, TypeScript, Python and LLM agents.<br>
+São Paulo, Brazil (UTC-3).
 
-## About me
+[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=vercel&logoColor=white)](https://thomas-luizon-portfolio.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/thomas-luizon/)
+<!-- email badge goes here -->
 
-- Based in Brazil
-- Working mainly with `.NET`, `Node.js`, `React`, `TypeScript`, and `JavaScript`
-- Interested in software architecture, product engineering, and solving real-world problems
+</div>
 
-## Tech stack
+---
 
-<p>
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white" alt="Sass" />
-</p>
+## <img src="https://raw.githubusercontent.com/orbit-habits/.github/main/profile/orbit.png" width="28" alt=""> Orbit
 
-## Connect
+**An AI that keeps your routine going.** A habit coach I built solo, for web and Android.
 
-<p>
-  <a href="mailto:thomaslrgregorio@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://www.linkedin.com/in/thomas-luizon" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://thomas-luizon-portfolio.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-</p>
+[Website](https://useorbit.org) · [Web app](https://app.useorbit.org) · [Frontend code](https://github.com/orbit-habits/orbit-ui-mobile) · [API code](https://github.com/orbit-habits/orbit-api)
+
+| | |
+|---|---|
+| **Apps** | Next.js and React on the web. Expo and React Native on Android, with a home-screen widget |
+| **API** | .NET 10, Clean Architecture, CQRS, PostgreSQL |
+| **AI** | 71 in-app tools, plus an OAuth 2.1 MCP server with 94 tools |
+| **Integrations** | Google Calendar, Notion, Stripe, Google Play Billing |
+
+The rule behind the AI: every AI and MCP action goes through the same command pipeline as the app, never straight to the database. Risky changes ask for confirmation first.
+
+## How I ship with AI agents
+
+Agents write most of the code. I own the spec, the checks, the review and the decision. That is how I merged more than 3,000 pull requests on Orbit.
+
+```mermaid
+flowchart LR
+    A[Ticket with a<br>pass or fail check] --> B[Agent in its own<br>git worktree]
+    B --> C[Pull request]
+    C --> D[CI]
+    D --> E[Fresh AI review]
+    E --> F[Merge]
+    D -. fails .-> B
+    E -. findings .-> B
+```
+
+## Selected work
+
+| Domain | What I did |
+|---|---|
+| **Wealth management** | Moved trade generation to an async flow: 25% more peak throughput (C#, Python, AWS) |
+| **AI outreach** | Turned an AI texting and calling agent into a HIPAA-aware .NET product, load-tested at 10,000 members with no duplicate sends |
+| **Accounting SaaS** | Built LLM insights where code computes every number and a verifier drops ungrounded ones (Django, OpenAI, Nuxt) |
+| **Investment platform, XP Inc.** | Cut financial batch time by 60% by removing PostgreSQL lock contention, and card approval from days to minutes (.NET, Kafka) |
+
+## Toolbox
+
+| | |
+|---|---|
+| **Languages** | C#, TypeScript, Python, Go, Ruby |
+| **Backend** | .NET, Django, Rails, Node.js |
+| **Frontend** | React, Next.js, React Native, Expo |
+| **Data and messaging** | PostgreSQL, SQL Server, DynamoDB, Redis, Kafka, RabbitMQ, SQS |
+| **Cloud** | AWS, Azure, Google Cloud |
+| **AI** | Claude API, OpenAI API, MCP, agent workflows |
